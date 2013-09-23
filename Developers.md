@@ -1,1 +1,1 @@
-Note about debugging: the plugin doesn't work in local. Google authentication will most likely fail to the first redirection, and if you enter manually the authorization code in the URL, then it will fail when trying to get the access token. Google will return a Missing authorization error.
+Note about debugging: the plugin works in local. For Google you need to have a valid url (for example in your /etc/hosts add 127.0.0.1 mymoodletest.net)
