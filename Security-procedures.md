@@ -15,7 +15,7 @@ Please do not post about security issues in this tracker, in the forums on moodl
 I reviews the issue and evaluates its potential impact on all supported versions of the plugin.
 I works with the issue reporter to resolve the problem, following the Security issue development process and keeping details of the problem and its solution hidden until a release is made.
 New versions are created and tested.
-New packages are created and made available on the github repositories and download.moodle.org.
+New packages are created and made available on the private github repository first then in the public github repository and download.moodle.org.
 Advisories are mailed to administrators of subscribed Moodle sites, giving a period of time when they can upgrade before the issue becomes public.
 A public announcement is made about the security issue in the tracker issue.
 
