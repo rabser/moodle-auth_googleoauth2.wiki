@@ -18,3 +18,12 @@ New versions are created and tested.
 New packages are created and made available on the github repositories and download.moodle.org.
 Advisories are mailed to administrators of subscribed Moodle sites, giving a period of time when they can upgrade before the issue becomes public.
 A public announcement is made about the security issue in the tracker issue.
+
+## Security issue development process
+Issues identified as security issues are resolved in a slightly different way, in order to achieve responsible disclosure.
+
+Security issues should not be listed in the private repository till a fix is release in the private repository.
+Solutions to security issues should not made available in public repositories.
+If a developer has shared a solution as Git branches via Github, they should be asked to provide the solutions as stand-alone patches attached to the issue and to remove the solution from Github.
+Details of security issues will be shared with subscribed admins as soon as the fix is release in the private repository.
+Details of security issues will not be publicly announced until few weeks after a release to allow admins to update.
