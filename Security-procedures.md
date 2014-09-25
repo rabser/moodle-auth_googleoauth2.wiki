@@ -26,4 +26,4 @@ Security issues should not be listed in the private repository till a fix is rel
 Solutions to security issues should not made available in public repositories.
 If a developer has shared a solution as Git branches via Github, they should be asked to provide the solutions as stand-alone patches attached to the issue and to remove the solution from Github.
 Details of security issues will be shared with subscribed admins as soon as the fix is release in the private repository.
-Details of security issues will not be publicly announced until few weeks after a release to allow admins to update.
+Details of security issues will not be publicly announced until a week after a public release to allow admins to update.
