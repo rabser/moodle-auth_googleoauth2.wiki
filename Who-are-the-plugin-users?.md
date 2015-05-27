@@ -20,3 +20,8 @@ Questions
 * on 100 users using a LMS, how many are willing to logging with Google/Facebook...
 * which provider these users are most likely to use if they had a choice?
 * do they understand the difference between connect with Google and manual auth?
+
+User profiles
+
+Personas
+
